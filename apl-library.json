@@ -1,0 +1,20 @@
+{
+  "name": "pinterest_api_sdk",
+  "package": "pinterest-api-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة pinterest_api_sdk للغة APL",
+  "description": "مكتبة pinterest للغة APL. كلمات عربية للغة APL تلف حزمة pinterest.",
+  "entry": "pinterest_api_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pinterest-api-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pinterest_api_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pinterest_api_sdk"
+}
